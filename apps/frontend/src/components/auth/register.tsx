@@ -231,7 +231,7 @@ export function RegisterAfter({
                 )}
                 &nbsp;
                 <a
-                  href={`https://postiz.com/terms`}
+                  href={`https://chazmarques-blip.github.io/zathur-social/terms.html`}
                   className="underline hover:font-bold"
                   rel="nofollow"
                 >
@@ -240,7 +240,7 @@ export function RegisterAfter({
                 &nbsp;
                 {t('and', 'and')}&nbsp;
                 <a
-                  href={`https://postiz.com/privacy`}
+                  href={`https://chazmarques-blip.github.io/zathur-social/privacy.html`}
                   rel="nofollow"
                   className="underline hover:font-bold"
                 >

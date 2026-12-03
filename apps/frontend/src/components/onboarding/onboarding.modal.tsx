@@ -409,7 +409,7 @@ const OnboardingStep2: FC<{ onBack: () => void; onNext: () => void }> = ({
         </div>
         <a
           className="cursor-pointer px-[24px] h-[44px] bg-[#4DA2E3] hover:bg-[#2F7FC4] text-white transition-colors rounded-[8px] text-[14px] font-[600] flex items-center gap-[8px] shrink-0"
-          href="https://docs.postiz.com/public-api/introduction"
+          href="https://github.com/chazmarques-blip/zathur-social"
           target="_blank"
         >
           <McpClientIcon client={apiTab} size={18} />
